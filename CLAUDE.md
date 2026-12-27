@@ -122,9 +122,6 @@ src/
     aircrafts-repository.test.ts  # BRT helpers + repository query tests (mocks Prisma)
     use-cases.test.ts            # Query use cases: delegation + default params
     api-key.test.ts              # apiKeyMiddleware: missing key, wrong key, correct key
-worker/
-  adsb-proxy.js                  # Cloudflare Worker — not currently used in production
-  wrangler.toml
 ```
 
 ## Environment Variables
